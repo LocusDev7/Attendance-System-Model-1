@@ -97,11 +97,14 @@ According to the [AN1445 Antenna Design Guide](https://community.nxp.com/pwmxy87
 Equation:
 
 <img width="175" height="123" alt="image" src="https://github.com/user-attachments/assets/ee571c8a-0471-4a6b-a7f0-2025c65c0e7c" />
+
 Obviously, this equation is crazy to solve right now without understand what the values are, so I used this website found on Google: [Antenna Generator Tool](https://antennagenerator.com/tool).
 
 These is what the generated schematic looks like in the website. The values in the image are not final since I need to adjust based on the board dimensions.
+
 <img width="810" height="432" alt="Screenshot 2026-11-21 193116" src="https://github.com/user-attachments/assets/75d742f2-2c41-4daa-8b13-b6e6a0ca7f74" />
 
+**Total time spent: 1h30m**
 
 # December 6th: Schematic Finished!!!!!!!
 
