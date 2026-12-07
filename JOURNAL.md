@@ -107,7 +107,7 @@ For example:
 <img width="540" height="514" alt="image" src="https://github.com/user-attachments/assets/e998064e-237b-4e51-930f-f91d21d12198" />
 
 Final Completed Schematic
-Sorry if the quality is bad, I don't know how to upload a high quality image.
+Sorry if the quality is bad, I don't know how to upload a high quality image. I had spent a lot of time rechecking the component and value selections to ensure that there would be no issues during the manufacturing process and also to verify that nothing electrically disastrous would happen.
 <img width="1237" height="878" alt="Screenshot 2026-12-06 193714" src="https://github.com/user-attachments/assets/81b152df-6ce7-407d-b09c-f575bc39600e" />
 
 **Total time spent: 3h30m**
