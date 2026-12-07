@@ -90,9 +90,11 @@ Okay, I know I have been gone for a while, but I have spent most of my night fin
 As I mentioned before, school has been taking a large amount of my time, so every bit of progress is important.
 
 In the event the ESP32 every loses wifi connection, I added this real time clock so that the logging for student attendance does not get lost and the time is accurate.
+
 <img width="421" height="471" alt="image" src="https://github.com/user-attachments/assets/3cee9cd7-108c-481a-912c-7432d73114c1" />
 
 This battery level sensor was a last minute addition because I asked Gemini if there was a way to do this and I stumbled upon this component. Nothing too special here.
+
 <img width="575" height="394" alt="image" src="https://github.com/user-attachments/assets/67ed271c-894e-42d0-93de-d0b143aa95cd" />
 
 And finnalllly, this was the last component I added. This RGB LED is primarily used so that the user can know what is occurring when the card is scanned.
@@ -104,5 +106,8 @@ For example:
 
 <img width="540" height="514" alt="image" src="https://github.com/user-attachments/assets/e998064e-237b-4e51-930f-f91d21d12198" />
 
+Final Completed Schematic
+Sorry if the quality is bad, I don't know how to upload a high quality image.
+<img width="1237" height="878" alt="Screenshot 2026-12-06 193714" src="https://github.com/user-attachments/assets/81b152df-6ce7-407d-b09c-f575bc39600e" />
 
 **Total time spent: 3h30m**
