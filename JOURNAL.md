@@ -133,3 +133,33 @@ Sorry if the quality is bad, I don't know how to upload a high quality image. I 
 <img width="1237" height="878" alt="Screenshot 2026-12-06 193714" src="https://github.com/user-attachments/assets/81b152df-6ce7-407d-b09c-f575bc39600e" />
 
 **Total time spent: 3h30m**
+
+# December 8th: LOCKED IN!!! MASSIVE UPDATE
+
+I cannot begin to express how happy I am to see the project come together. After school today, I thought it might be a good idea to get started on the PCB design and while I was initially confused as how to start with the copper loop; I managed to actually do it.
+
+I started with assigning the footprints to each component in the schematic, which took me a decent amount of time, considering that I also had to go online and download the 3D model for some components that KiCad did not support/provide.
+
+<img width="1919" height="1031" alt="Screenshot 2026-12-08 162726" src="https://github.com/user-attachments/assets/bee1b746-3444-47df-8aab-f6b49bdc0ca5" />
+
+This was what the window looked like with all the components randomly placed.
+
+<img width="1439" height="774" alt="Screenshot 2026-12-08 180253" src="https://github.com/user-attachments/assets/cfed739f-308c-403f-a045-5baa6f9d9170" />
+
+I spent a lot of time trying to find any sort of plugin or generator that could create the copper loop for me with precise values. It did take me over an hour but I stumbled upon this website: [Coil Calculator](https://daskalakispiros.com/weblab/coil-calculator)
+
+I matched the exact values form the Antenna Calculator website and I got this:
+
+<img width="599" height="826" alt="image" src="https://github.com/user-attachments/assets/bcff943f-b5b7-4ff1-8814-a410f77d0193" />
+
+The following two screenshots are the board layout I envision when the project is completed.
+
+PCB View:
+
+<img width="967" height="638" alt="Screenshot 2026-12-08 204254" src="https://github.com/user-attachments/assets/de04bfdf-142c-48d3-93d7-a9c67533550f" />
+
+3D View:
+
+<img width="1439" height="773" alt="Screenshot 2026-12-08 204318" src="https://github.com/user-attachments/assets/8b16d800-9514-4a8f-bcd3-ed6e22bd45e4" />
+
+**Total time spent: 4h**
