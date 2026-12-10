@@ -173,6 +173,7 @@ The only real issue that I have having is trying to find the best spots to place
 
 <img width="1544" height="860" alt="image" src="https://github.com/user-attachments/assets/6472e226-60aa-4d4d-9a60-5362c2262b27" />
 
+Not yet finished with the design, but this is a good start. I'll do some work in the following days...
 
 **Total time spent: 2h30m**
 
