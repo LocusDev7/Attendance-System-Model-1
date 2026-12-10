@@ -171,5 +171,8 @@ The only real issue that I have having is trying to find the best spots to place
 
 <img width="1119" height="608" alt="image" src="https://github.com/user-attachments/assets/3beb8db1-6d60-4099-b65a-5e57da9598ac" />
 
-**Total time spent: 1h**
+<img width="1544" height="860" alt="image" src="https://github.com/user-attachments/assets/6472e226-60aa-4d4d-9a60-5362c2262b27" />
+
+
+**Total time spent: 2h30m**
 
