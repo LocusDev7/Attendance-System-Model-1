@@ -163,3 +163,13 @@ PCB View:
 <img width="1439" height="773" alt="Screenshot 2026-12-08 204318" src="https://github.com/user-attachments/assets/8b16d800-9514-4a8f-bcd3-ed6e22bd45e4" />
 
 **Total time spent: 4h**
+
+# December 9th: Little progress update
+
+Today, I just spent a little bit of time organizing and arranging the future layout. Nothing too much or difficult. 
+The only real issue that I have having is trying to find the best spots to place the components. I want to make sure that when designing the case soon that nothing will be out of place for when a case is 3D printed.
+
+<img width="1119" height="608" alt="image" src="https://github.com/user-attachments/assets/3beb8db1-6d60-4099-b65a-5e57da9598ac" />
+
+**Total time spent: 1h**
+
