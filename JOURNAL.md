@@ -177,3 +177,12 @@ Not yet finished with the design, but this is a good start. I'll do some work in
 
 **Total time spent: 2h30m**
 
+# December 10th: Routing progress
+
+After school today, I have decided to spend some time just routing, so I could get the PCB design done and ready for Autodesk Fusion.
+
+<img width="1918" height="1032" alt="image" src="https://github.com/user-attachments/assets/3663d9af-afc1-4898-ae12-dd88cc66dc10" />
+
+**Total time spent: 1h**
+
+
